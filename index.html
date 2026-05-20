@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Curso Completo de HTML</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#eef2f7;
+    color:#1f2937;
+}
+
+header{
+    background:linear-gradient(135deg,#020617,#1e3a8a,#2563eb);
+    color:white;
+    padding:70px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:48px;
+}
+
+header p{
+    font-size:20px;
+    margin-top:15px;
+}
+
+nav{
+    background:#020617;
+    padding:16px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:12px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    width:90%;
+    margin:35px auto;
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.14);
+}
+
+h2{
+    color:#1e40af;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#0f172a;
+    margin-top:25px;
+    margin-bottom:10px;
+}
+
+p, li{
+    font-size:17px;
+    line-height:1.8;
+}
+
+ul{
+    margin-left:25px;
+}
+
+.codigo{
+    background:#0f172a;
+    color:#dbeafe;
+    padding:20px;
+    border-radius:12px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+.explicacion{
+    background:#eff6ff;
+    border-left:6px solid #2563eb;
+    padding:18px;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:22px;
+    margin-top:20px;
+}
+
+.card{
+    background:#f8fafc;
+    border-radius:16px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:11px 18px;
+    border-radius:8px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e3a8a;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#1e40af;
+    color:white;
+    padding:13px;
+}
+
+td{
+    border:1px solid #cbd5e1;
+    padding:12px;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #94a3b8;
+    border-radius:8px;
+}
+
+footer{
+    background:#020617;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Curso Completo de HTML</h1>
+    <p>Aprende HTML con teoría, ejemplos y explicación de cada código</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#concepto">Concepto</a>
+    <a href="#estructura">Estructura</a>
+    <a href="#etiquetas">Etiquetas</a>
+    <a href="#ejemplos">Ejemplos</a>
+    <a href="#proyectos">Mini páginas</a>
+    <a href="#conclusion">Conclusión</a>
+</nav>
+
+<section id="inicio">
+    <h2>Introducción</h2>
+    <p>
+        HTML es la base principal de las páginas web. Todo sitio de internet,
+        desde una página sencilla hasta una tienda en línea, necesita HTML para
+        mostrar su contenido.
+    </p>
+
+    <p>
+        Con HTML se pueden crear títulos, párrafos, imágenes, enlaces, botones,
+        listas, tablas, formularios y secciones completas. También permite
+        organizar la información para que el usuario pueda verla de forma clara.
+    </p>
+
+    <p>
+        HTML normalmente se combina con CSS y JavaScript. HTML crea la estructura,
+        CSS mejora el diseño visual y JavaScript agrega funciones interactivas.
+    </p>
+</section>
+
+<section id="concepto">
+    <h2>¿Qué es HTML?</h2>
+    <p>
+        HTML significa <b>HyperText Markup Language</b>, que en español significa
+        Lenguaje de Marcado de Hipertexto.
+    </p>
+
+    <p>
+        No es un lenguaje de programación, porque no realiza operaciones lógicas
+        como sumar, comparar o repetir procesos. HTML es un lenguaje de marcado,
+        porque usa etiquetas para indicar qué tipo de contenido se mostrará.
+    </p>
+
+    <h3>Funciones principales de HTML</h3>
+    <ul>
+        <li>Crear la estructura de una página web.</li>
+        <li>Mostrar texto, imágenes, videos y enlaces.</li>
+        <li>Crear formularios para registrar información.</li>
+        <li>Organizar contenido en secciones.</li>
+        <li>Permitir la conexión con CSS y JavaScript.</li>
+        <li>Crear páginas informativas, tiendas, blogs y portafolios.</li>
+    </ul>
+</section>
+
+<section id="estructura">
+    <h2>Estructura básica de HTML</h2>
+
+    <div class="codigo">
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Mi primera página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Bienvenido&lt;/h1&gt;
+    &lt;p&gt;Esta es mi página web.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <h3>¿Qué hace este código?</h3>
+        <p><b>&lt;!DOCTYPE html&gt;</b> indica que el documento usa HTML5.</p>
+        <p><b>&lt;html lang="es"&gt;</b> indica que la página está en español.</p>
+        <p><b>&lt;head&gt;</b> guarda información interna de la página.</p>
+        <p><b>&lt;meta charset="UTF-8"&gt;</b> permite usar tildes y ñ.</p>
+        <p><b>&lt;title&gt;</b> muestra el nombre en la pestaña del navegador.</p>
+        <p><b>&lt;body&gt;</b> contiene todo lo visible para el usuario.</p>
+    </div>
+</section>
+
+<section id="etiquetas">
+    <h2>Etiquetas importantes</h2>
+
+    <table>
+        <tr>
+            <th>Etiqueta</th>
+            <th>Función</th>
+            <th>Ejemplo</th>
+        </tr>
+        <tr>
+            <td>&lt;h1&gt;</td>
+            <td>Crea un título principal</td>
+            <td>&lt;h1&gt;Hola&lt;/h1&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;p&gt;</td>
+            <td>Crea un párrafo</td>
+            <td>&lt;p&gt;Texto&lt;/p&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;img&gt;</td>
+            <td>Inserta imágenes</td>
+            <td>&lt;img src="foto.jpg"&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;a&gt;</td>
+            <td>Crea enlaces</td>
+            <td>&lt;a href="#"&gt;Inicio&lt;/a&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;button&gt;</td>
+            <td>Crea botones</td>
+            <td>&lt;button&gt;Enviar&lt;/button&gt;</td>
+        </tr>
+        <tr>
+            <td>&lt;form&gt;</td>
+            <td>Crea formularios</td>
+            <td>&lt;form&gt;...&lt;/form&gt;</td>
+        </tr>
+    </table>
+</section>
+
+<section id="ejemplos">
+    <h2>Ejemplos de códigos explicados</h2>
+
+    <h3>Ejemplo 1: Títulos y párrafos</h3>
+    <div class="codigo">
+<pre>
+&lt;h1&gt;Mi página web&lt;/h1&gt;
+&lt;p&gt;Bienvenido a mi sitio creado con HTML.&lt;/p&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <p><b>&lt;h1&gt;</b> crea el título más importante de la página.</p>
+        <p><b>&lt;p&gt;</b> crea un párrafo de texto normal.</p>
+    </div>
+
+    <h3>Ejemplo 2: Imagen</h3>
+    <div class="codigo">
+<pre>
+&lt;img src="imagen.jpg" alt="Imagen de ejemplo"&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <p><b>src</b> indica la ruta o enlace de la imagen.</p>
+        <p><b>alt</b> muestra un texto si la imagen no carga.</p>
+    </div>
+
+    <h3>Ejemplo 3: Enlace</h3>
+    <div class="codigo">
+<pre>
+&lt;a href="https://www.google.com"&gt;Ir a Google&lt;/a&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <p><b>&lt;a&gt;</b> sirve para crear un enlace.</p>
+        <p><b>href</b> indica hacia dónde lleva ese enlace.</p>
+    </div>
+
+    <h3>Ejemplo 4: Botón</h3>
+    <div class="codigo">
+<pre>
+&lt;button&gt;Comprar ahora&lt;/button&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <p>Este código crea un botón que puede usarse en tiendas, formularios o menús.</p>
+    </div>
+
+    <h3>Ejemplo 5: Lista</h3>
+    <div class="codigo">
+<pre>
+&lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <p><b>&lt;ul&gt;</b> crea una lista sin orden.</p>
+        <p><b>&lt;li&gt;</b> crea cada elemento de la lista.</p>
+    </div>
+
+    <h3>Ejemplo 6: Formulario</h3>
+    <div class="codigo">
+<pre>
+&lt;form&gt;
+    &lt;input type="text" placeholder="Nombre"&gt;
+    &lt;input type="email" placeholder="Correo"&gt;
+    &lt;button&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+    </div>
+
+    <div class="explicacion">
+        <p><b>&lt;form&gt;</b> agrupa los campos del formulario.</p>
+        <p><b>input type="text"</b> permite escribir texto.</p>
+        <p><b>input type="email"</b> permite escribir un correo.</p>
+        <p><b>placeholder</b> muestra una ayuda dentro del cuadro.</p>
+    </div>
+</section>
+
+<section id="proyectos">
+    <h2>Mini ejemplos de páginas web</h2>
+
+    <h3>Página de tienda</h3>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853">
+            <h3>Laptop</h3>
+            <p>Producto tecnológico para estudiar, trabajar y jugar.</p>
+            <p><b>Precio:</b> L 18,000</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+            <h3>Celular</h3>
+            <p>Teléfono moderno con cámara de alta calidad.</p>
+            <p><b>Precio:</b> L 9,500</p>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+    <h3>Página de restaurante</h3>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+            <h3>Pizza</h3>
+            <p>Pizza familiar con queso, pepperoni y salsa especial.</p>
+            <p><b>Precio:</b> L 280</p>
+            <button>Ordenar</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+            <h3>Hamburguesa</h3>
+            <p>Hamburguesa con papas fritas y bebida.</p>
+            <p><b>Precio:</b> L 160</p>
+            <button>Ordenar</button>
+        </div>
+    </div>
+
+    <h3>Página de contacto</h3>
+    <div class="explicacion">
+        <p>
+            Esta sección imita una página de contacto. Sirve para que el usuario
+            escriba su nombre, correo y mensaje.
+        </p>
+    </div>
+
+    <input type="text" placeholder="Nombre completo">
+    <input type="email" placeholder="Correo electrónico">
+    <textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+    <button>Enviar</button>
+</section>
+
+<section id="conclusion">
+    <h2>Conclusión</h2>
+    <p>
+        HTML es el primer paso para crear páginas web. Permite construir la
+        estructura del sitio y organizar toda la información que verá el usuario.
+    </p>
+
+    <p>
+        Con HTML se pueden crear páginas educativas, tiendas virtuales,
+        restaurantes, portafolios, formularios, blogs y muchos proyectos más.
+    </p>
+
+    <p>
+        Para que una página se vea profesional, HTML debe combinarse con CSS.
+        CSS permite agregar colores, tamaños, sombras, posiciones, diseños
+        modernos y efectos visuales.
+    </p>
+</section>
+
+<footer>
+    <p>Curso de HTML - Página educativa profesional</p>
+    <p>Creado como ejemplo escolar con explicación de códigos</p>
+</footer>
+
+</body>
+</html>
